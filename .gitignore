@@ -12,3 +12,8 @@ __pycache__/
 *.log
 app.log
 ringkasan-log.txt
+bukti/
+.venv/
+__pycache__/
+*.pyc
+ci-report.json
