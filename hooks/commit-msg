@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+MSG_FILE="$1"
+COMMIT_MSG=$(cat "$MSG_FILE")
+
+# Regex utk mencocokkan Conventional Commits
+REGEX="^(feat|fix|docs|chore|refactor|test)(\(.*\))?: .+"
+
+if [[ ! $COMMIT_MSG =~ $REGEX ]]; then
+    echo "GALAT: Pesan commit harus mengikuti pola Conventional Commits (feat, fix, docs, chore, refactor, test)!" >&2
+    exit 1
+fi
+
+exit 0
