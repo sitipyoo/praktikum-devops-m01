@@ -8,3 +8,5 @@ Linux atau WSL2, Python 3.10 ke atas, Bash 5
 ## Menjalankan
 ```bash
 ./setup.sh
+Pipeline dikelola dengan GitHub Actions.
+Pipeline berjalan dengan GitHub Actions.
