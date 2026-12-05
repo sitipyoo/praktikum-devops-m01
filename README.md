@@ -8,3 +8,4 @@ Linux atau WSL2, Python 3.10 ke atas, Bash 5
 ## Menjalankan
 ```bash
 ./setup.sh
+Uji paths-ignore.
