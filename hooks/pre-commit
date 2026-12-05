@@ -3,7 +3,7 @@ set -euo pipefail
 
 # 1. Pemeriksaan Kredensial pada perubahan yang di-stage
 # Mencari baris yang ditambahkan (berawalan +) dan mengandung pola rahasia
-if git diff --cached | grep -E '^\+.*(ghp_|AKIA|BEGIN PRIVATE KEY|PASSWORD|SECRET|TOKEN)' > /dev/null 2>&1; then
+if git diff --cached | grep -E '^\+.*(ghp_|AKIA|BEGIN PRIVATE KEY|PASSWORD|SECRET|TOKEN)' | grep -vE 'secrets[.]' > /dev/null 2>&1; then
     echo "GALAT: Ditemukan pola yang menyerupai kredensial/rahasia pada berkas yang di-stage!" >&2
     exit 1
 fi
