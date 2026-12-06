@@ -17,3 +17,4 @@ bukti/
 __pycache__/
 *.pyc
 ci-report.json
+laporan-test.xml
